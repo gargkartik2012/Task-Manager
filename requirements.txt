@@ -1,0 +1,6 @@
+fastapi
+sqlalchemy
+pydantic_settings
+pyjwt
+pwdlib
+pwdlib[argon2]
